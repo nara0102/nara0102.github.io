@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Informatics Engineering student at Tadulako University · Research Assistant · KKN Tematik Team Leader · Software Engineering, Data Science & UI/UX
+subtitle: Informatics Engineering Student at Tadulako University · AI Research Assistant · KKN-T Team Leader · Software Engineering, Data Science & UI/UX
 
 profile:
   align: right
@@ -10,8 +10,8 @@ profile:
   image_circular: false
   more_info: >
     <p><a href="mailto:lukmankkin@gmail.com">lukmankkin@gmail.com</a></p>
-    <p><a href="tel:+6282247376056">+62 822 4737 6056</a></p>
-    <p>Jl. Basuki Rahmat, Tatura Selatan, Palu, Central Sulawesi, Indonesia</p>
+    <p>ORCID: <a href="https://orcid.org/0009-0009-2011-2724" target="_blank" rel="noopener noreferrer">0009-0009-2011-2724</a></p>
+    <p>Palu City, Central Sulawesi, Indonesia</p>
 
 selected_papers: false
 social: true
@@ -33,6 +33,6 @@ For the **Pemberdayaan Desa Binaan (PDB)** programme in Desa Ambesia Selatan, I 
 
 I have also worked as a **Junior Data Scientist Intern** through the MSIB programme and completed a school internship supporting IT and administrative work at the **North Morowali Communication and Informatics Office**.
 
-For **PATABA (Portal Aset Tanah Pemerintah Daerah)**, a website collaboration with **BPKAD Kota Palu**, I contributed as a **System Analyst and UI/UX Designer**. I worked with the project team to understand client needs and shape the requirements and interface direction. The work is awaiting the next budget cycle before finishing and deployment. [View the PATABA project summary](https://nara0102.github.io/projects/2_project/).
+For **PATABA (Portal Aset Tanah Pemerintah Daerah)**, an independent four-person student team initiative developed for regional government land asset administration (**BPKAD Kota Palu**), I served as **Lead Software Engineer**. I built the functional web prototype using **Django**, integrating interactive **ApexCharts** visualizations and automated PDF reporting to streamline asset tracking workflows. [View the PATABA project summary](https://nara0102.github.io/projects/2_project/).
 
 I use this site to share my academic work, research, and project outputs. For academic or professional inquiries, contact me at [lukmankkin@gmail.com](mailto:lukmankkin@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/lukman-hakim-1nrv/) and [GitHub](https://github.com/nara0102).
