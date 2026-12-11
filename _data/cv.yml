@@ -1,151 +1,127 @@
 cv:
   name: Lukman Hakim
-  label: Informatics Engineering Student | Research Assistant | Data Science & UI/UX
+  label: Final-Year Informatics Student | AI Research Assistant | Software Engineering & Data Science
   email: lukmankkin@gmail.com
-  phone: "+62 822 4737 6056"
   address:
-    street: Jl. Basuki Rahmat, Tatura Selatan
     city: Palu
-    region: Sulawesi Tengah, Indonesia
+    region: Central Sulawesi, Indonesia
   website: https://nara0102.github.io
   summary: >-
-    Final-year Informatics Engineering student at Tadulako University with practical
-    experience in community-based research, student-team leadership, IoT-enabled web
-    implementation, data science, and visual brand communication. Combines structured
-    technical analysis with user-centered design, content production, and field coordination.
+    Final-year Informatics Engineering undergraduate at Tadulako University (GPA 3.54/4.00,
+    coursework completed) operating at the intersection of Applied AI, Software Engineering,
+    Data Science, and UI/UX Design. Experienced in serverless web architectures, IoT telemetry
+    integration, dataset curation, and community-based digital transformation.
   social_networks:
-    - network: LinkedIn
-      username: lukman-hakim-1nrv
-    - network: GitHub
-      username: nara0102
-    - network: Instagram
-      username: chzie_vrce
+    - network: ORCID
+      username: 0009-0009-2011-2724
+    - network: Google Scholar
+      username: w6eEOYsAAAAJ
     - network: ResearchGate
       username: Lukman-Hakim-112
+    - network: GitHub
+      username: nara0102
+    - network: LinkedIn
+      username: lukman-hakim-1nrv
 
   sections:
     Education:
       - institution: Tadulako University
-        location: Palu, Central Sulawesi, Indonesia
-        area: Informatics Engineering, Department of Information Technology, Faculty of Engineering
-        degree: Bachelor of Computer Science (S.Kom.)
-        start_date: "2022"
+        location: Palu, Indonesia
+        area: Informatics Engineering (Intelligent Systems & NLP)
+        degree: S.Kom.
+        start_date: "2022-08"
         end_date: present
         highlights:
-          - Final-year undergraduate student completing a thesis and revising a journal manuscript.
+          - "Final-year undergraduate (GPA 3.54/4.00); coursework completed with flexible schedule for full-time or remote roles."
+          - "Finalizing undergraduate thesis on Content-Based Filtering (TF-IDF, Cosine Similarity, BM25, Jaccard) and preparing a SINTA 2 / Scopus journal manuscript."
       - institution: SMK Rahmani Beteleme
-        location: Beteleme Village, Lembo District, North Morowali Regency, Central Sulawesi, Indonesia
-        area: Computer and Network Engineering
-        degree: Vocational High School
-        start_date: "2019"
-        end_date: "2022"
+        location: North Morowali, Indonesia
+        area: Computer and Network Engineering (TKJ)
+        degree: SMK
+        start_date: "2019-07"
+        end_date: "2022-05"
         highlights:
-          - Active in Scout activities and achieved Bantara rank.
-          - Completed a vocational internship at the North Morowali Communication and Informatics Office.
-      - institution: SMP Negeri 1 Lembo Raya
-        location: Jamor Jaya Village, Lembo Raya District, North Morowali Regency, Central Sulawesi, Indonesia
-        area: General Studies
-        degree: Junior High School
-        start_date: "2016"
-        end_date: "2019"
-        highlights:
-          - Represented the school twice in district-level National Science Olympiad (OSN) competitions in Natural Sciences.
-          - Participated in a district-level creative dance competition and school Scout activities.
-          - Helped with family retail and market sales, building customer-service, responsibility, and teamwork skills.
-      - institution: SD Negeri Jamor Jaya
-        location: Jamor Jaya Village, Lembo District, Morowali Regency, Central Sulawesi, Indonesia
-        area: General Studies
-        degree: Elementary School
-        start_date: "2010"
-        end_date: "2016"
-        highlights:
-          - Participated in sub-district OLS2N and FLS2N competitions.
-      - institution: TK Larokumpi Jamor Jaya
-        location: Jamor Jaya Village, Lembo District, Morowali Regency, Central Sulawesi, Indonesia
-        area: Early Childhood Education
-        degree: Kindergarten
-        start_date: "2009"
-        end_date: "2010"
+          - Completed vocational IT and administrative internship at Diskominfo Morowali Utara.
+          - Active in Scout organization (achieved Bantara rank).
 
     Experience:
       - company: Tadulako University — Pemberdayaan Desa Binaan (PDB)
-        position: Research Assistant and KKN Tematik Student Team Leader (Ketua Unit)
-        location: Desa Ambesia Selatan, Central Sulawesi, Indonesia
+        position: AI Research Assistant & KKN-T Team Leader
+        location: Palu, Indonesia
         start_date: "2025-08"
         end_date: present
-        summary: Supported SITANPAS research and field implementation under Principal Investigator Ir. Dr. Yuli Asmi Rahman, S.T., M.Eng.
+        summary: SITANPAS v1 & v2 research and deployment under Principal Investigator Ir. Dr. Yuli Asmi Rahman, S.T., M.Eng.
         highlights:
-          - Led and coordinated the cross-functional student team during field implementation and community activities.
-          - Coordinated integration of ESP32 smart scales with the SITANPAS web platform through the ThingSpeak API; supported platform administration and catch-data monitoring.
-          - Led collaborative development of Ambesia Fish brand identity, including logo, packaging, and brand guidelines; presented the brand and supported its introduction to the community.
-          - Produced visual communication and digital-content materials, and supported copyright recording and trademark registration through DJKI.
-          - Supported system socialization with four fishing groups.
-      - company: PT Vinix Seven Aurum, through PT Inovasi Lentera Cipta Kreasi
-        position: Junior Data Scientist Intern (MSIB)
-        location: Yogyakarta, Indonesia (Remote)
+          - Engineered SITANPAS v2 serverless fisheries platform using React.js, TypeScript, Supabase, and PostgreSQL (layer-by-layer RLS/RBAC security auditing) with dual-mode ESP32/HX711 IoT telemetry ingestion.
+          - Co-authoring a research manuscript prepared for SINTA 2 / Scopus journal submission; published a Field Implementation Report (DOI 10.13140/RG.2.2.25645.45285) and two Kaggle datasets (10.0 Usability Score).
+          - Co-creator of registered software copyright HKI No. EC002026257783; designed AMBESIA FISH visual identity and facilitated DJKI trademark registration (Reg. No. IDM001483911).
+          - Led KKN-T student unit in Desa Ambesia Selatan, coordinating system socialization with four local fishing groups.
+      - company: PATABA — Independent Student Team (for BPKAD Kota Palu)
+        position: Lead Software Engineer
+        location: Palu, Indonesia
+        start_date: "2026-03"
+        end_date: "2026-09"
+        summary: Functional web prototype for regional government land asset administration.
+        highlights:
+          - Led a four-person student engineering team (UI/UX, DBA, PM) to design and build a Django-based land asset management prototype.
+          - Implemented interactive ApexCharts dashboards and automated PDF asset profile export workflows.
+      - company: PT Vinix Seven Aurum (MSIB Program)
+        position: Junior Data Scientist Intern
+        location: Remote
         start_date: "2025-02"
         end_date: "2025-05"
         highlights:
-          - Completed an internship focused on data science, data analysis, and data-informed decision support.
-          - Worked with data acquisition, cleaning, exploratory analysis, visualization, statistical analysis, business intelligence, and predictive modeling.
-          - Curated, cleaned, and published an Indonesian public-university international undergraduate-program dataset on Kaggle as a final project.
-      - company: Dinas Komunikasi dan Informatika Kabupaten Morowali Utara
-        position: IT and Administrative Support Intern (Praktik Kerja Lapangan)
-        location: North Morowali Regency, Central Sulawesi, Indonesia
+          - Performed end-to-end data acquisition, cleaning, exploratory data analysis (EDA), visualization, and predictive modeling using Python (Pandas, Scikit-Learn).
+          - Developed behavioral segmentation and risk stratification models (pseudo-label hybrid K-Means & Random Forest) and published an Indonesian public-university dataset on Kaggle.
+      - company: Diskominfo Kabupaten Morowali Utara
+        position: IT & Administrative Support Intern (PKL)
+        location: North Morowali, Indonesia
         start_date: "2020-11"
         end_date: "2021-05"
         highlights:
-          - Supported general administrative work and day-to-day office operations.
-          - Assisted IT staff with technical and operational tasks and basic hardware and software maintenance.
-          - Built experience in workplace communication, organization, and teamwork.
+          - Supported daily office administration, technical documentation, and basic IT hardware, software, and network maintenance.
 
     Skills:
-      - name: Graphic Design and Digital Content
-        keywords:
-          - Canva
-          - Figma
-          - UI/UX design
-          - Brand identity
-          - Packaging design
-          - Visual communication
-          - Photography
-          - Short-form video editing
-          - Digital content production
-      - name: Software, Web, and IoT
+      - name: Software, Web & IoT
         keywords:
           - Python
           - Django
+          - TypeScript
           - JavaScript
-          - SQL
-          - HTML and CSS
+          - React.js
+          - Tailwind CSS
+          - SQL & PostgreSQL (RLS/RBAC)
           - Supabase
           - REST APIs
-          - ESP32
-          - ThingSpeak
-          - Git and GitHub
-      - name: Data Science and Applied AI
+          - ESP32 & IoT Telemetry
+          - Git & GitHub
+      - name: Data Science & Applied AI
         keywords:
-          - Data cleaning
-          - Exploratory data analysis
-          - Data visualization
-          - Pandas
-          - Scikit-learn
-          - TF-IDF
-          - Cosine similarity
-          - Predictive modeling
-          - Generative AI
-      - name: Research and Project Coordination
+          - Pandas & Scikit-Learn
+          - Exploratory Data Analysis (EDA)
+          - TF-IDF & Cosine Similarity
+          - BM25 & Information Retrieval
+          - Clustering & Classification
+          - Data Visualization
+          - QGIS Spatial Analysis
+      - name: UI/UX & Brand Communication
         keywords:
-          - Research and development
-          - Requirements analysis
-          - System analysis
-          - Field coordination
-          - Community engagement
-          - Intellectual-property facilitation
+          - Figma
+          - Canva
+          - Brand Identity & Packaging
+          - Visual Communication
+          - Photography & Digital Content
+      - name: Research & Coordination
+        keywords:
+          - Technical & Academic Writing
+          - System & Requirements Analysis
+          - Project & Field Coordination
+          - IP & Trademark Facilitation
 
     Certificates:
-      - name: Pengenalan ke Logika Pemrograman (Programming Logic 101)
-      - name: Belajar Dasar Git dengan GitHub
-      - name: Belajar Analisis Data dengan Python
-      - name: Belajar Dasar Visualisasi Data
-      - name: Belajar Machine Learning untuk Pemula
+      - name: "Registered Copyright (HKI) — SITANPAS (DJKI No. EC002026257783)"
+      - name: "MSME Trademark Facilitation — AMBESIA FISH (DJKI Reg. No. IDM001483911)"
+      - name: "Data Classification and Summarization — IBM SkillsBuild x Hacktiv8 (Jul 2025)"
+      - name: "Certificate of Appreciation & High Performance: Junior Data Scientist — PT Vinix Seven Aurum (Jun 2025)"
+      - name: "Official Certificate: Junior Data Scientist (MSIB VINIX7 Batch 2) — PT Inovasi Lentera Cipta Kreasi (Jun 2025)"
+      - name: "Belajar Machine Learning untuk Pemula & Analisis Data dengan Python — Dicoding"
