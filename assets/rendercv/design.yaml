@@ -3,5 +3,9 @@ design:
   theme: classic
   page:
     size: a4
+    top_margin: 1.5cm
+    bottom_margin: 1.5cm
+    left_margin: 1.5cm
+    right_margin: 1.5cm
     show_footer: false
     show_top_note: false
