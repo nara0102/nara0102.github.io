@@ -1,7 +1,7 @@
 ---
 layout: page
 title: PATABA — Regional Land Asset Portal
-description: Website development collaboration with BPKAD Kota Palu.
+description: Django-based regional land asset management web prototype built for BPKAD Kota Palu.
 img:
 importance: 2
 category: portfolio
@@ -9,26 +9,31 @@ category: portfolio
 
 ## Project context
 
-**PATABA** (Portal Aset Tanah Pemerintah Daerah) is a website-development collaboration with **BPKAD Kota Palu** concerning information management and recording of local-government land assets.
+**PATABA** (Portal Aset Tanah Pemerintah Daerah) is an independent four-person student team initiative developed to modernize land asset recording, tracking, and reporting workflows for **BPKAD Kota Palu**.
 
 ## Role and contributions
 
-I contributed as a **System Analyst** and **UI/UX Designer**. My work included observing existing workflows, analyzing system requirements, preparing scope-of-work documentation, and developing a user-experience concept for a government service.
+I served as **Lead Software Engineer**, collaborating with teammates handling UI/UX design, database administration, and project management. My primary technical contributions included:
 
-## Design materials
+- Architecting and developing the core web application using **Python** and **Django**.
+- Implementing interactive asset monitoring dashboards powered by **ApexCharts**.
+- Building automated **PDF asset profile export** workflows to simplify administrative reporting.
+- Managing local testing and live client demo tunneling via **ngrok**.
 
-The project mark and dashboard design below are portfolio materials. The dashboard is shown as a design artifact and does not imply that the system has been deployed. Both images are constrained to a responsive display frame.
+## Prototype and visual materials
+
+The project mark and dashboard preview below are public-safe portfolio artifacts from the prototype stage. Both images are constrained to a responsive display frame.
 
 <figure>
   <img src="{{ '/assets/img/projects/pataba/pataba-logo.png' | relative_url }}" alt="PATABA logo design" style="display:block; max-width:100%; max-height:420px; width:auto; height:auto; object-fit:contain; margin:0 auto;">
-  <figcaption>PATABA logo design.</figcaption>
+  <figcaption>PATABA visual identity mark.</figcaption>
 </figure>
 
 <figure>
-  <img src="{{ '/assets/img/projects/pataba/pataba-dashboard.png' | relative_url }}" alt="PATABA dashboard design concept" style="display:block; max-width:100%; max-height:420px; width:auto; height:auto; object-fit:contain; margin:0 auto;">
-  <figcaption>PATABA dashboard design concept.</figcaption>
+  <img src="{{ '/assets/img/projects/pataba/pataba-dashboard.png' | relative_url }}" alt="PATABA dashboard prototype preview" style="display:block; max-width:100%; max-height:420px; width:auto; height:auto; object-fit:contain; margin:0 auto;">
+  <figcaption>PATABA web dashboard prototype preview.</figcaption>
 </figure>
 
 ## Project status
 
-The collaboration is awaiting further confirmation and coordination. Any materials shared here will be limited to public-safe project and design information.
+Completed as a **functional web prototype** (not deployed to live agency production). All visuals and descriptions presented here are strictly limited to public-safe project materials without exposing internal institutional records.
