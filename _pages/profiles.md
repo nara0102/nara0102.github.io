@@ -7,29 +7,25 @@ nav: true
 nav_order: 7
 ---
 
-<!-- 1. PROFIL UTAMA: Teks Kiri | Foto Kanan -->
+<!-- 1. PROFIL UTAMA: Versi Ramah & Santai -->
 <div class="row align-items-start mb-5">
   <div class="col-md-8">
-    <h2>Lukman Hakim</h2>
-    <p>I am a final-year Informatics Engineering undergraduate at <strong>Universitas Tadulako</strong>, Department of Information Technology, Faculty of Engineering (entered 2022), focusing on Intelligent Systems. Having completed all coursework, I am finalizing my undergraduate thesis and journal manuscript submissions toward my <strong>S.Kom.</strong> degree.</p>
+    <h2>Hi, I'm Lukman — most people call me Luki! 👋</h2>
+    <p>While the <a href="/">homepage</a> covers the formal side, this page is a closer look at who I am beyond the code. I'm a final-year Informatics Engineering student at <strong>Universitas Tadulako</strong> with a foundation in <strong>software engineering</strong>, currently wrapping up my undergraduate thesis and journal manuscript.</p>
+    <p>Outside engineering and data, I have a soft spot for <strong>visual design, photography, and art</strong>. When I'm off the clock, you'll probably find me grinding ranked matches in <strong>Mobile Legends (MLBB)</strong> or <strong>Honor of Kings (HOK)</strong>, binge-watching series and films, or winding down with a good book or novel.</p>
 
-    <h3>Research interests</h3>
+    <h3>What I'm currently working on</h3>
     <ul>
-      <li>Information retrieval and natural language processing (NLP)</li>
-      <li>Software engineering and IoT-enabled web systems</li>
-      <li>Machine learning, data science, and visual analytics</li>
-      <li>Digital transformation for maritime communities and public services</li>
+      <li><strong>AI Research Assistant &amp; KKN-T Team Leader (PDB):</strong> Leading technical implementation and field coordination for <strong>SITANPAS</strong> under Dr. Ir. Yuli Asmi Rahman, S.T., M.Eng.</li>
+      <li><strong>Lead Software Engineer (PATABA):</strong> Built a Django land-asset management system with an independent cross-departmental student team (TI &amp; SI) for BPKAD Kota Palu.</li>
+      <li><strong>Research Focus:</strong> Information Retrieval &amp; NLP, IoT-enabled web systems, data science, and practical digital tools for coastal communities.</li>
     </ul>
-
-    <h3>Current &amp; recent roles</h3>
-    <p>I serve as an <strong>AI Research Assistant</strong> under <strong>Dr. Ir. Yuli Asmi Rahman, S.T., M.Eng.</strong> and served as <strong>Ketua Unit (Student Team Leader)</strong> for the KKN Tematik team in Desa Ambesia Selatan under the Pemberdayaan Desa Binaan (PDB) programme. My work bridges applied research, full-stack development, IoT telemetry processing, visual communication, and community deployment.</p>
-    <p>From March to September 2026, I served as <strong>Lead Software Engineer</strong> in an independent cross-departmental student team (Informatics Engineering &amp; Information Systems) building <strong>PATABA</strong>, a Django-based land asset management system for BPKAD Kota Palu, now awaiting the 2027 deployment cycle.</p>
   </div>
 
   <div class="col-md-4">
     <figure>
-      <img src="{{ '/assets/img/yellow.png' | relative_url }}" alt="Portrait of Lukman Hakim" style="display:block; max-width:100%; max-height:420px; width:auto; height:auto; object-fit:contain; margin:0 auto; border-radius:0.5rem;">
-      <figcaption>Lukman Hakim.</figcaption>
+      <img src="{{ '/assets/img/yellow.png' | relative_url }}" alt="Portrait of Lukman Hakim (Luki)" style="display:block; max-width:100%; max-height:420px; width:auto; height:auto; object-fit:contain; margin:0 auto; border-radius:0.5rem;">
+      <figcaption>Luki — off-duty portrait.</figcaption>
     </figure>
   </div>
 </div>
@@ -106,6 +102,28 @@ nav_order: 7
 - **Undergraduate Thesis Advisor:** [Ir. Yusuf Anshori, S.T., M.T.](https://orcid.org/0000-0001-7829-4190) — Academic supervisor for thesis (Tugas Akhir) on Information Retrieval &amp; recommendation systems, Universitas Tadulako.
 - **Hardware &amp; IoT Integration:** Robotics Team, Department of Electrical Engineering, Universitas Tadulako (ESP32/HX711 smart scale hardware for SITANPAS).
 - **PATABA Independent Team (TI &amp; SI — BPKAD Kota Palu):** Cross-departmental four-student collaboration with **Uswatun Hasanah HN** (UI/UX Designer), **Rifki Harum** (Database Administrator), and **Muhammad Yusuf** (Project Manager), where I served as Lead Software Engineer.
+
+## Off-duty &amp; side quests
+
+I like keeping things authentic—work hard on clean code and visuals, then log in for a few matches to reset my brain.
+
+<details class="mb-4">
+  <summary style="cursor:pointer; font-weight:600;">🎮 Gaming corner — MLBB &amp; HOK (click if you're open-minded enough 😉)</summary>
+  <div class="row mt-3">
+    <div class="col-md-6 mb-3">
+      <figure>
+        <img src="{{ '/assets/img/mlbb-profile.jpg' | relative_url }}" alt="Mobile Legends profile screenshot" style="width:100%; height:220px; object-fit:cover; border-radius:0.5rem;">
+        <figcaption>Mobile Legends: Bang Bang — Mid / Roam enjoyer.</figcaption>
+      </figure>
+    </div>
+    <div class="col-md-6 mb-3">
+      <figure>
+        <img src="{{ '/assets/img/hok-profile.jpg' | relative_url }}" alt="Honor of Kings profile screenshot" style="width:100%; height:220px; object-fit:cover; border-radius:0.5rem;">
+        <figcaption>Honor of Kings — casual side quest.</figcaption>
+      </figure>
+    </div>
+  </div>
+</details>
 
 ## Personal &amp; social channels
 
