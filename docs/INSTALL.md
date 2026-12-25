@@ -197,7 +197,9 @@ Starting version [v0.3.5](https://github.com/alshedivat/al-folio/releases/tag/v0
 4. Wait for a few minutes and let the action complete. You can see the progress in the **Actions** tab. If completed successfully, in addition to the `main` branch, your repository should now have a newly built `gh-pages` branch. **Do NOT touch this branch!**
 5. Finally, in the **Settings** of your repository, in the Pages section, set the branch to `gh-pages` (**NOT** to `main`). For more details, see [Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#choosing-a-publishing-source).
 
-If you keep your site on another branch, open `.github/workflows/deploy.yml` **on the branch you keep your website on** and change `on->push->branches` and `on->pull\_request->branches` to the branch you keep your website on. This will trigger the action on pulls/pushes on that branch. The action will then deploy the website on the branch it was triggered from.
+Pull requests targeting `main` or `master` also receive a public preview at `https://<your-github-username>.github.io/pr-preview/<PR-number>/`. The preview is built with its matching Jekyll `baseurl`, kept separate from the production site and other previews, and removed when the pull request closes. Previews are published only for branches in the same repository; GitHub does not grant write access to workflows triggered by fork pull requests.
+
+Production deployment is intentionally restricted to `main` and `master`. If you use another production branch, update the workflow branch filters and the production branch guard in the `deploy` job.
 
 ### Manual deployment to GitHub Pages
 
