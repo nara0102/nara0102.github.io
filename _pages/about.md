@@ -23,6 +23,42 @@ latest_posts:
   enabled: false
 ---
 
+{% assign same_as = '' | split: ',' %}
+{% capture github_url %}https://github.com/{{ site.data.socials.github_username }}{% endcapture %}
+{% assign same_as = same_as | push: github_url %}
+{% capture orcid_url %}https://orcid.org/{{ site.data.socials.orcid_id }}{% endcapture %}
+{% assign same_as = same_as | push: orcid_url %}
+{% capture linkedin_url %}https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}{% endcapture %}
+{% assign same_as = same_as | push: linkedin_url %}
+{% capture scholar_url %}https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}{% endcapture %}
+{% assign same_as = same_as | push: scholar_url %}
+{% capture researchgate_url %}https://www.researchgate.net/profile/{{ site.data.socials.research_gate_profile }}{% endcapture %}
+{% assign same_as = same_as | push: researchgate_url %}
+{% capture kaggle_url %}https://www.kaggle.com/{{ site.data.socials.kaggle_id }}{% endcapture %}
+{% assign same_as = same_as | push: kaggle_url %}
+{% assign person_name = site.first_name | append: ' ' | append: site.last_name %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ person_name | jsonify }},
+  "url": {{ site.url | append: '/' | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "jobTitle": "AI Research Assistant",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universitas Tadulako",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Palu",
+      "addressCountry": "ID"
+    }
+  },
+  "sameAs": {{ same_as | jsonify }}
+}
+</script>
+
 I am an Informatics Engineering undergraduate at **Tadulako University**, in the Department of Information Technology, Faculty of Engineering. I entered in 2022 and am completing my thesis and journal manuscript revisions as I work toward my **Bachelor of Computer Science (S.Kom.)** degree.
 
 My interests span **software engineering, machine learning and data science, human-computer interaction (HCI/UI/UX), and IoT-enabled web systems**. I am interested in applying technology to practical needs in maritime communities and public services.
