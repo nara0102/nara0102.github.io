@@ -61,10 +61,21 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
   failures.push("`Gemfile` must not use git-branch pin for `al_math`; use released gem version.");
 }
 
-for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
+for (const forbiddenPath of ["_includes", "_layouts", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
   if (exists(forbiddenPath)) {
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }
+}
+
+const sassEntries = exists("_sass") ? fs.readdirSync(path.join(root, "_sass")) : [];
+const hasAcknowledgedThemeOverride =
+  sassEntries.length === 1 &&
+  sassEntries[0] === "_themes.scss" &&
+  fs.statSync(path.join(root, "_sass", "_themes.scss")).isFile() &&
+  exists(".al-folio-overrides.yml") &&
+  read(".al-folio-overrides.yml").includes("  _sass/_themes.scss:");
+if (exists("_sass") && !hasAcknowledgedThemeOverride) {
+  failures.push("Starter must not own `_sass` except for an acknowledged `_sass/_themes.scss` site override.");
 }
 
 for (const forbiddenGlobPath of [
