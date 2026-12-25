@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://nara0102.github.io/pr-preview/16/sitemap.xml
